@@ -38,7 +38,7 @@ export const QuestionHints = ({ q, exam, feedback, onHint }: Props) => {
             ))}
           </ol>
           {revealed && (
-            <p ref={reveal} tabIndex={-1} className="font-medium">
+            <p ref={reveal} tabIndex={-1} className="font-semibold">
               Answer: <span lang="es">{q.answer}</span>
             </p>
           )}

@@ -83,7 +83,7 @@ export const MockIntro = ({ progress, variants, onStart, onResponses }: Props) =
           <p className="leading-relaxed min-h-7 text-xs text-muted-foreground max-sm:text-2xs">
             {s.spanish}
           </p>
-          <strong className="mt-2.5 mb-2 block font-heading text-2xl font-medium">
+          <strong className="mt-2.5 mb-2 block font-heading text-2xl font-semibold">
             {s.minutes} minutes
           </strong>
           <span className="text-xs text-muted-foreground max-sm:text-2xs">
@@ -132,7 +132,7 @@ export const MockIntro = ({ progress, variants, onStart, onResponses }: Props) =
               {partOf(r) && <span>{partOf(r)}</span>}
               {historyMarks(r).map((mark) =>
                 mark.state === "score" ? (
-                  <strong className="font-medium" key={mark.title}>
+                  <strong className="font-semibold" key={mark.title}>
                     {historyMarkText(mark)}
                   </strong>
                 ) : (

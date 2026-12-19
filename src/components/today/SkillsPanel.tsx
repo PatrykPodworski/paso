@@ -36,7 +36,7 @@ export const SkillsPanel = ({ progress, navigate, practice }: Props) => (
             <Icon name={s.icon} size={17} />
           </span>
           <span className="flex-1">
-            <strong className="flex justify-between font-medium text-muted-foreground text-xs max-xl:text-2xs max-lg:text-sm max-md:text-xs">
+            <strong className="flex justify-between font-semibold text-muted-foreground text-xs max-xl:text-2xs max-lg:text-sm max-md:text-xs">
               {s.name}
               <small className="font-normal text-muted-foreground text-2xs">
                 {stats.practised} practised

@@ -181,7 +181,7 @@ const VocabularySession = ({ words, progress, onReview, onClose }: VocabularySes
         </div>
       ) : (
         <div className="py-7 px-9 max-sm:py-5 max-sm:px-4">
-          <div className="text-center py-6 px-4 border border-border rounded-2xl bg-card max-sm:py-5 max-sm:px-3">
+          <div className="text-center py-6 px-4 rounded-2xl glass max-sm:py-5 max-sm:px-3">
             <Eyebrow>{word.topic.toLocaleUpperCase()} · SPANISH → ENGLISH</Eyebrow>
             <p className="leading-relaxed text-foreground text-sm mt-6">
               Can you remember the meaning?
@@ -352,7 +352,7 @@ export const PocketVocabulary = ({ progress, onReview, onAddWords, onLearn }: Pr
           <Icon name="layers" size={28} />
         </span>
       </SectionHeading>
-      <div className="border border-border rounded-2xl overflow-hidden bg-card">
+      <div className="rounded-2xl overflow-hidden glass">
         <dl className="vocabulary-stats grid grid-cols-4 m-0 border-b border-border max-sm:grid-cols-2">
           {[
             [due.length, "To review"],
@@ -411,7 +411,7 @@ export const PocketVocabulary = ({ progress, onReview, onAddWords, onLearn }: Pr
         <h3 className="text-base font-semibold tracking-tight" id="topics-title">
           Topics
         </h3>
-        <ul className="m-0 mt-3 list-none p-0 rounded-2xl border border-border bg-card">
+        <ul className="m-0 mt-3 list-none p-0 rounded-2xl glass">
           {topics.map(({ topic, optional, cards }, index) => {
             const counts = topicCounts(cards, progress);
             const adding = Math.min(WORDS_PER_ADD, counts.new);
@@ -468,7 +468,7 @@ export const PocketVocabulary = ({ progress, onReview, onAddWords, onLearn }: Pr
             titleId="flashcards-title"
             text="Every unlocked word, with its next review."
           >
-            <label className="text-sm flex items-center gap-2 bg-card border border-border rounded-lg pl-2.5 w-52 max-md:w-full text-muted-foreground">
+            <label className="text-sm flex items-center gap-2 bg-card border border-input rounded-lg pl-2.5 w-52 max-md:w-full text-muted-foreground">
               <Icon name="search" size={17} />
               <input
                 value={search}
@@ -482,7 +482,7 @@ export const PocketVocabulary = ({ progress, onReview, onAddWords, onLearn }: Pr
           {filtered.length ? (
             <ul
               aria-labelledby="flashcards-title"
-              className="vocabulary-list list-none p-0 m-0 max-h-95 overflow-y-auto border border-border rounded-xl bg-card"
+              className="vocabulary-list list-none p-0 m-0 max-h-95 overflow-y-auto rounded-xl glass"
             >
               {filtered.map((w) => {
                 const entry = progress.vocabularyReviews[w.id];

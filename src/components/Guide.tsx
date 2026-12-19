@@ -108,7 +108,7 @@ export const Guide = ({ progress, onCheck }: Props) => {
             <Icon name="external" size={15} />
           </TextLink>
         </div>
-        <div className="w-36 h-40 max-xl:w-29 max-xl:h-35 shrink-0 border border-border bg-muted rounded-t-arch rounded-b-2xl text-7xl max-xl:text-6xl font-heading font-medium flex max-lg:hidden flex-col items-center justify-center text-foreground leading-none">
+        <div className="w-36 h-40 max-xl:w-29 max-xl:h-35 shrink-0 border border-border bg-muted rounded-t-arch rounded-b-2xl text-7xl max-xl:text-6xl font-heading font-semibold flex max-lg:hidden flex-col items-center justify-center text-foreground leading-none">
           A1
           <span className="font-sans text-2xs tracking-widest mt-4">UN PEQUEÑO GRAN PASO</span>
         </div>
@@ -121,7 +121,7 @@ export const Guide = ({ progress, onCheck }: Props) => {
               {["Skill", "Time", "What you do", "Points"].map((h) => (
                 <th
                   key={h}
-                  className="text-muted-foreground font-medium text-xs max-sm:text-2xs py-3.5 px-2.5 border-b border-b-border"
+                  className="text-muted-foreground font-semibold text-xs max-sm:text-2xs py-3.5 px-2.5 border-b border-b-border"
                 >
                   {h}
                 </th>
@@ -154,7 +154,7 @@ export const Guide = ({ progress, onCheck }: Props) => {
         <PassingRule />
         <Panel className="p-7 max-xl:p-6">
           <Eyebrow>WHAT THE EXAMINER LOOKS FOR</Eyebrow>
-          <h3 className="tracking-normal font-heading text-2xl font-medium mt-2 mx-0 mb-3">
+          <h3 className="tracking-normal font-heading text-2xl font-semibold mt-2 mx-0 mb-3">
             Be clear. Cover the task.
           </h3>
           {CRITERIA.map(([icon, title, text]) => (

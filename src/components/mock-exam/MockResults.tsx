@@ -53,10 +53,10 @@ type PointsProps = {
 
 const Points = ({ value, unscored = "Not scored", children }: PointsProps) =>
   value === undefined ? (
-    <strong className="my-2.5 text-sm font-medium">{unscored}</strong>
+    <strong className="my-2.5 text-sm font-semibold">{unscored}</strong>
   ) : (
     <>
-      <strong className="font-heading text-4xl font-medium">
+      <strong className="font-heading text-4xl font-semibold">
         {value}
         <small className="text-base text-muted-foreground">/25</small>
       </strong>

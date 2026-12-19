@@ -131,7 +131,7 @@ export const PathPage = ({
           className="w-65 shrink-0 p-6 self-start sticky top-5 max-xl:w-57 max-lg:w-auto max-lg:self-stretch max-lg:static max-lg:grid max-lg:grid-cols-2 max-lg:gap-5 max-sm:grid-cols-1"
         >
           <Eyebrow className="max-lg:col-span-full">HOW YOUR PATH WORKS</Eyebrow>
-          <h3 className="tracking-normal font-heading font-medium leading-tight text-2xl mt-3 mx-0 mb-6 max-lg:m-0 max-lg:col-span-full">
+          <h3 className="tracking-normal font-heading font-semibold leading-tight text-2xl mt-3 mx-0 mb-6 max-lg:m-0 max-lg:col-span-full">
             Learn it. Try it.
             <br />
             Make it yours.

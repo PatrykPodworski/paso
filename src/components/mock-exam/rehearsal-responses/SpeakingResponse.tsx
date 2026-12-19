@@ -9,7 +9,7 @@ type Props = { question: Question; transcript?: string; score?: LiveScore };
 // A scored talk: the transcript, one turn per line, then Lucía's grade of it.
 export const SpeakingResponse = ({ question, transcript, score }: Props) => (
   <div className="flex flex-col gap-2">
-    <p className="font-medium">{question.prompt}</p>
+    <p className="font-semibold">{question.prompt}</p>
     {transcript !== undefined && score ? (
       <>
         <div className="flex flex-col gap-1 rounded-lg border border-border p-3" lang="es">

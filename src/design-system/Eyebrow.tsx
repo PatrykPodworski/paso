@@ -10,9 +10,9 @@ const VARIANT = {
   checklist: "block text-2xs tracking-widest font-bold text-muted-foreground",
   small: "block text-2xs tracking-widest font-bold text-muted-foreground",
   phrase: "flex items-center gap-1.5 text-2xs tracking-widest font-bold text-muted-foreground",
-  unit: "block text-2xs max-sm:leading-normal tracking-widest font-medium text-muted-foreground",
+  unit: "block text-2xs max-sm:leading-normal tracking-widest font-semibold text-muted-foreground",
   pathUnit:
-    "block text-2xs max-sm:leading-normal tracking-widest font-medium text-muted-foreground",
+    "block text-2xs max-sm:leading-normal tracking-widest font-semibold text-muted-foreground",
 };
 
 type Props = {

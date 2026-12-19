@@ -126,7 +126,7 @@ export const QuestionHeading = ({
         <h2
           ref={heading}
           tabIndex={-1}
-          className={`font-heading tracking-tight col-start-1 row-start-1 ${headingMargin(q)} mx-0 mb-6 text-2xl font-medium leading-normal focus:outline-none max-md:mx-0 max-md:mb-5`}
+          className={`font-heading tracking-tight col-start-1 row-start-1 ${headingMargin(q)} mx-0 mb-6 text-2xl font-semibold leading-normal focus:outline-none max-md:mx-0 max-md:mb-5`}
         >
           {q.prompt}
         </h2>

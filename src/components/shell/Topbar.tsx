@@ -24,7 +24,7 @@ export const Topbar = ({ page, progress, openNav, openSettings }: Props) => (
       <span className="breadcrumb flex items-center gap-3 max-md:gap-2 text-xs max-md:text-2xs text-muted-foreground">
         Your Spanish journey
         <Icon name="chevron" size={13} className="max-md:hidden" />
-        <strong className="font-medium text-foreground max-md:hidden">
+        <strong className="font-semibold text-foreground max-md:hidden">
           {page === "backoffice" ? "Backoffice" : navigation.find((n) => n.id === page)?.label}
         </strong>
       </span>

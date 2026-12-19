@@ -13,7 +13,7 @@ const markAutofocus = (el: HTMLElement | null) => el?.setAttribute("autofocus", 
 
 export const TeachingCard = ({ q, onContinue }: Props) => (
   <div className={cardPadding(false)}>
-    <h2 className="font-heading tracking-tight text-2xl font-medium leading-normal mbs-3.5 mbe-4">
+    <h2 className="font-heading tracking-tight text-2xl font-semibold leading-normal mbs-3.5 mbe-4">
       {q.prompt}
     </h2>
     {q.teach ? (

@@ -22,12 +22,12 @@ const KEY_SIZE = {
 // for PRESSABLE's disabled opacity, hence `!` on the revealed answers.
 const tone = (picked: boolean, right: boolean, wrong: boolean) =>
   wrong
-    ? "incorrect border-destructive bg-destructive/5 text-destructive disabled:opacity-100!"
+    ? "incorrect border-destructive bg-destructive-subtle text-destructive disabled:opacity-100!"
     : right
-      ? "correct border-success bg-success/10 text-success disabled:opacity-100!"
+      ? "correct border-success bg-success-subtle text-success disabled:opacity-100!"
       : picked
         ? "border-primary bg-primary/10"
-        : "border-border bg-card";
+        : "border-input bg-card";
 
 type OptionProps = {
   option: string;

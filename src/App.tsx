@@ -243,7 +243,7 @@ const App = () => {
       {problemDialog}
       {toast && (
         <div
-          className="fixed bottom-6 inset-x-4 mx-auto w-fit z-100 flex items-center gap-2.5 py-3.5 px-5 rounded-lg bg-foreground text-background text-sm shadow-xl"
+          className="fixed bottom-6 inset-x-4 mx-auto w-fit z-100 flex items-center gap-2.5 py-3.5 px-5 rounded-2xl glass-floating text-popover-foreground text-sm"
           role="status"
         >
           <Icon name="check" size={17} />

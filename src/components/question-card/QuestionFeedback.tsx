@@ -18,14 +18,14 @@ const PANEL = "rounded-lg border p-5 mbs-6 max-md:py-5 max-md:px-4";
 
 const TONE = {
   success: {
-    box: "border-success/20 bg-success/10",
-    icon: "bg-success/15 text-success",
+    box: "border-transparent bg-success-subtle",
+    icon: "bg-success-subtle text-success",
     heading: "text-success",
     paragraph: "text-foreground",
   },
   needsWork: {
-    box: "border-destructive/20 bg-destructive/5",
-    icon: "bg-destructive/10 text-destructive",
+    box: "border-transparent bg-destructive-subtle",
+    icon: "bg-destructive-subtle text-destructive",
     heading: "text-destructive",
     paragraph: "text-foreground",
   },
@@ -35,7 +35,7 @@ type PracticeReviewProps = { q: Question; checked: number };
 
 const PracticeReview = ({ q, checked }: PracticeReviewProps) => (
   <>
-    <div className="rounded-lg border border-border bg-card py-4 px-5 mt-4 max-md:p-3.5">
+    <div className="rounded-2xl glass py-4 px-5 mt-4 max-md:p-3.5">
       <Eyebrow>One possible answer</Eyebrow>
       <p lang="es" className="mt-2.5 mx-0 mb-4 text-sm leading-loose text-foreground">
         {q.answer}

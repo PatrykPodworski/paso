@@ -27,7 +27,7 @@ export const LiveStart = ({
     {failure && (
       <Notice as="div">
         <div>
-          <p className="font-medium">The talk didn’t work.</p>
+          <p className="font-semibold">The talk didn’t work.</p>
           <p>{failure} Nothing was scored or saved.</p>
         </div>
       </Notice>

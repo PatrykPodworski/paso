@@ -2,13 +2,14 @@ import type { ComponentProps } from "react";
 import { PRESSABLE } from "./pressable";
 
 const BASE =
-  "inline-flex justify-center items-center border gap-3 rounded-lg font-semibold leading-normal";
+  "inline-flex justify-center items-center border gap-3 rounded-4xl font-semibold leading-normal";
 
 const VARIANT = {
   primary:
-    "bg-primary border-transparent text-primary-foreground shadow-sm enabled:hover:bg-primary/80 enabled:hover:shadow-md",
-  secondary: "bg-card border-border enabled:hover:bg-muted",
-  danger: "text-destructive bg-destructive/10 border-destructive/30",
+    "bg-primary border-transparent text-primary-foreground shadow-edge enabled:hover:bg-[color-mix(in_oklch,var(--primary),black_10%)]",
+  secondary: "bg-transparent border-input enabled:hover:bg-muted",
+  danger:
+    "text-destructive bg-destructive-subtle border-transparent enabled:hover:bg-destructive enabled:hover:text-destructive-foreground",
 };
 
 const SIZE = {

@@ -10,7 +10,7 @@ type Props = {
 
 export const Panel = ({ as: Tag = "div", className = "", ...rest }: Props) => (
   <Tag
-    className={`${Tag === "button" ? PRESSABLE : ""} bg-card border border-border rounded-xl ${className}`}
+    className={`${Tag === "button" ? PRESSABLE : ""} glass rounded-2xl ${className}`}
     {...rest}
   />
 );

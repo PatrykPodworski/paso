@@ -10,7 +10,7 @@ type Props = { text?: string; variant?: keyof typeof TEXT };
 
 export const MemoryHint = ({ text, variant = "default" }: Props) =>
   text ? (
-    <div className="mt-4 py-4 px-5 border border-border rounded-lg bg-card text-foreground">
+    <div className="mt-4 py-4 px-5 rounded-lg glass text-foreground">
       <span className="flex items-center gap-2 text-muted-foreground text-xs font-semibold">
         <Icon name="spark" size={17} />
         Memory hint

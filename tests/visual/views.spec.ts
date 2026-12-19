@@ -48,6 +48,8 @@ const shot = async (page: Page, name: string) => {
 
 for (const view of ["today", "path", "practice", "exam", "guide", "backoffice"]) {
   test(`view: ${view}`, async ({ page }) => {
+    // The full exercise list is about 147,000px tall, so its screenshot can take over 30s in CI.
+    test.slow(view === "backoffice");
     await page.goto(`/${view}`);
     await shot(page, view);
   });

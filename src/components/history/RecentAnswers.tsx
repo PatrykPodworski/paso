@@ -32,7 +32,7 @@ export const RecentAnswers = ({ recent }: Props) => {
         titleId="recent-answers-title"
         text="Your latest answers across all tasks, newest first."
       />
-      <ol className="border border-border rounded-2xl bg-card px-6 max-md:px-4">
+      <ol className="rounded-2xl glass px-6 max-md:px-4">
         {rows.map(({ a, q }) => {
           const result = answerResult(a.correct);
 
@@ -56,7 +56,7 @@ export const RecentAnswers = ({ recent }: Props) => {
                 )}
               </div>
               <div className="shrink-0 text-right">
-                <p className={`text-xs font-medium ${result.tone}`}>{result.label}</p>
+                <p className={`text-xs font-semibold ${result.tone}`}>{result.label}</p>
                 <time dateTime={a.at} className="block mt-1 text-2xs text-muted-foreground">
                   {new Date(a.at).toLocaleDateString()}
                 </time>

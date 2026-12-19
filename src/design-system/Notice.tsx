@@ -18,7 +18,7 @@ export const Notice = ({
   ...rest
 }: Props) => (
   <Tag
-    className={`my-4 flex items-start gap-3 rounded-lg border px-5 py-4 text-sm leading-relaxed max-md:gap-2 max-md:p-4 ${positive ? "border-success/20 bg-success/10" : "border-border bg-muted"} ${className}`}
+    className={`my-4 flex items-start gap-3 rounded-2xl px-5 py-4 text-sm leading-relaxed max-md:gap-2 max-md:p-4 ${positive ? "bg-success-subtle" : "bg-muted"} ${className}`}
     {...rest}
   >
     {icon && <Icon name={icon} className="mt-0.5 w-4" />}

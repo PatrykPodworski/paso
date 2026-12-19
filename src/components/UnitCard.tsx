@@ -108,9 +108,7 @@ export const UnitCard = ({ unit, onPath = false, progress, start, expanded, onEx
   const at = PLACE[onPath ? "path" : "today"];
 
   return (
-    <article
-      className={`unit-card border rounded-lg bg-card overflow-hidden ${expanded ? "border-border shadow-md " : "border-border"} ${at.card}`}
-    >
+    <article className={`unit-card glass rounded-2xl overflow-hidden ${at.card}`}>
       <button
         type="button"
         className={`${PRESSABLE} unit-summary ${SUMMARY} ${at.summary}`}

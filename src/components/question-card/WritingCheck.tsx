@@ -18,7 +18,7 @@ const FLAGS = {
     label: "Passed",
     icon: "check",
     border: "border-success/20",
-    badge: "bg-success/10 text-success",
+    badge: "bg-success-subtle text-success",
   },
   good: {
     label: "Partly passed",
@@ -30,7 +30,7 @@ const FLAGS = {
     label: "Not passed yet",
     icon: "x",
     border: "border-destructive/20",
-    badge: "bg-destructive/10 text-destructive",
+    badge: "bg-destructive-subtle text-destructive",
   },
 };
 

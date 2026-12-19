@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import type { ReactNode } from "react";
 
 const BASE =
-  "m-auto border border-border rounded-2xl p-0 text-popover-foreground bg-popover shadow-2xl overscroll-contain max-md:rounded-xl backdrop:bg-black/80 backdrop:backdrop-blur-xs";
+  "m-auto glass-floating border-0 rounded-4xl p-0 text-popover-foreground overscroll-contain max-md:rounded-2xl backdrop:bg-overlay backdrop:backdrop-blur-xs";
 
 type Props = {
   children: ReactNode;

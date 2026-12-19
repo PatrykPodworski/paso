@@ -2,8 +2,7 @@ import { Icon } from "../../design-system/Icon";
 import { OPTION_KEY } from "./AnswerOptions";
 import { PRESSABLE } from "../../design-system/pressable";
 
-const CHIP =
-  "flex items-center gap-2 rounded-md border border-border bg-card py-2.5 px-3 text-sm shadow-2xs";
+const CHIP = "flex items-center gap-2 rounded-md border border-input bg-card py-2.5 px-3 text-sm";
 
 type Props = {
   tokens: string[];

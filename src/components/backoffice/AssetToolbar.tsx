@@ -22,7 +22,7 @@ type Props = {
 };
 
 const FIELD = "flex flex-col gap-1.5";
-const LABEL = "text-sm font-medium";
+const LABEL = "text-sm font-semibold";
 
 export const AssetToolbar = ({
   units,
@@ -71,7 +71,7 @@ export const AssetToolbar = ({
         <CopyIdsButton flags={flags} />
       </div>
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <label className="flex items-center gap-2 min-h-11 text-sm font-medium cursor-pointer">
+        <label className="flex items-center gap-2 min-h-11 text-sm font-semibold cursor-pointer">
           <Checkbox
             aria-label={selectAll}
             checked={allVisible}

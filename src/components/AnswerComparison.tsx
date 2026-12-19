@@ -39,7 +39,7 @@ const AnswerText = ({ pieces }: AnswerTextProps) => {
     piece.mark === "missing" ? (
       <MissingMark key={key[i]} />
     ) : piece.mark === "wrong" ? (
-      <del key={key[i]} className={`${MARK} bg-destructive/15 decoration-destructive`}>
+      <del key={key[i]} className={`${MARK} bg-destructive-subtle decoration-destructive`}>
         {piece.text}
       </del>
     ) : (
@@ -55,7 +55,7 @@ const CorrectText = ({ pieces }: CorrectTextProps) => {
 
   return pieces.map((piece, i) =>
     piece.mark === "changed" ? (
-      <ins key={key[i]} className={`${MARK} bg-success/15 decoration-success`}>
+      <ins key={key[i]} className={`${MARK} bg-success-subtle decoration-success`}>
         {piece.text}
       </ins>
     ) : (

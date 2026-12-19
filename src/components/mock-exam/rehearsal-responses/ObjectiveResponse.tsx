@@ -12,7 +12,7 @@ export const ObjectiveResponse = ({ question, answer, correct }: Props) => (
       size={20}
     />
     <div className="flex flex-col gap-1">
-      <p className="font-medium">{question.prompt}</p>
+      <p className="font-semibold">{question.prompt}</p>
       <AnswerComparison answer={answer} correct={question.answer} />
     </div>
   </div>

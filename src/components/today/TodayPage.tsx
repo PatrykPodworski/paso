@@ -62,9 +62,9 @@ export const TodayPage = ({
                 <i className="h-1 w-1 rounded-full bg-primary" />
                 YOUR JOURNEY TO DELE A1
               </span>
-              <h2 className="font-heading text-5xl tracking-tight leading-none mt-5 mx-0 mb-3 text-foreground font-medium max-xl:text-4xl max-xl:mt-4 max-lg:text-5xl max-md:text-4xl">
+              <h2 className="font-heading text-5xl tracking-tight leading-none mt-5 mx-0 mb-3 text-foreground font-semibold max-xl:text-4xl max-xl:mt-4 max-lg:text-5xl max-md:text-4xl">
                 Small steps.
-                <br />A world of <em className="font-medium">Spanish.</em>
+                <br />A world of <em className="font-semibold">Spanish.</em>
               </h2>
               <p className="text-xs leading-relaxed text-muted-foreground max-w-70 mb-5 max-xl:max-w-62 max-lg:text-sm max-md:text-xs max-sm:max-w-57 max-sm:relative max-sm:z-3">
                 Real-life Spanish, little wins, and a clear path to your first diploma.
@@ -104,11 +104,11 @@ export const TodayPage = ({
           </SectionHeading>
           <div className="flex items-center gap-3 max-sm:gap-2 mb-4 text-xs max-sm:text-2xs text-muted-foreground">
             <span className="whitespace-nowrap">
-              <b className="font-medium text-foreground">{completed}</b> of {pathLessons.length}{" "}
+              <b className="font-semibold text-foreground">{completed}</b> of {pathLessons.length}{" "}
               lessons complete
             </span>
             <ProgressTrack value={progressPercent} className="flex-1" />
-            <b className="font-medium text-xs">{progressPercent}%</b>
+            <b className="font-semibold text-xs">{progressPercent}%</b>
           </div>
           <div className="flex flex-col gap-3">
             {shown.map((u) => (
@@ -145,7 +145,7 @@ export const TodayPage = ({
             </Eyebrow>
             <h3
               lang="es"
-              className="font-heading italic font-medium tracking-tight text-foreground text-3xl xl:text-4xl mt-5 max-lg:mt-3"
+              className="font-heading italic font-semibold tracking-tight text-foreground text-3xl xl:text-4xl mt-5 max-lg:mt-3"
             >
               Poco a poco.
             </h3>

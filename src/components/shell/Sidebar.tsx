@@ -30,15 +30,13 @@ export const Sidebar = ({
   <>
     {mobileNav && (
       <button
-        className={`${PRESSABLE} hidden max-md:block fixed inset-0 z-25 border-0 bg-black/80 backdrop-blur-xs`}
+        className={`${PRESSABLE} hidden max-md:block fixed inset-0 z-25 border-0 bg-overlay backdrop-blur-xs`}
         onClick={() => closeNav()}
         aria-label="Close navigation"
       />
     )}
     <aside
-      className={`${SIDEBAR} ${
-        mobileNav ? "max-md:translate-x-0 max-md:shadow-2xl" : "max-md:-translate-x-full"
-      }`}
+      className={`${SIDEBAR} ${mobileNav ? "max-md:translate-x-0" : "max-md:-translate-x-full"}`}
     >
       <a
         href="/today"

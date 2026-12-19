@@ -28,7 +28,7 @@ export const WritingMarks = ({ questions, answers, onMarks }: Props) => {
   });
 
   return (
-    <div className="mbs-7 flex flex-col gap-3.5 rounded-lg border border-border bg-card p-5 max-md:p-4">
+    <div className="mbs-7 flex flex-col gap-3.5 rounded-lg glass p-5 max-md:p-4">
       <FieldNote>
         An AI tutor marks each task from 0 to 3 like a DELE examiner and checks every requested
         point. Your answers go to OpenRouter for the feedback.

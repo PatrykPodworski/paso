@@ -2,7 +2,7 @@ type Props = { label: string; playing: boolean };
 
 export const PlayLabel = ({ label, playing }: Props) => (
   <>
-    <span className="text-sm font-medium max-sm:text-xs">{playing ? "Playing…" : label}</span>
+    <span className="text-sm font-semibold max-sm:text-xs">{playing ? "Playing…" : label}</span>
     <span
       className={`waveform flex items-center gap-0.5 h-7 ml-2 max-md:gap-0.5 max-md:ml-px ${playing ? "playing" : ""}`}
       aria-hidden="true"

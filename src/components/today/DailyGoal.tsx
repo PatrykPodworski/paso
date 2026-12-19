@@ -47,7 +47,7 @@ export const DailyGoal = ({ progress, openSettings }: Props) => {
             size={21}
             className="mb-1.5 text-muted-foreground"
           />
-          <strong className="font-heading text-4xl leading-none text-foreground font-medium">
+          <strong className="font-heading text-4xl leading-none text-foreground font-semibold">
             {today}
             <span className="font-sans text-sm tracking-wider text-muted-foreground pl-0.5">
               /{progress.goal}

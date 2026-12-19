@@ -39,7 +39,7 @@ type Props = {
 
 export const LiveResult = ({ score, turns, exam, onAgain, onContinue }: Props) => (
   <div className="mbs-5 border-bs border-border pbs-5">
-    <h3 className="font-heading text-2xl font-medium">
+    <h3 className="font-heading text-2xl font-semibold">
       {(exam ? EXAM_HEADINGS : HEADINGS)[score.grade]}
     </h3>
     <p className="mbs-2 text-sm leading-relaxed text-muted-foreground">
